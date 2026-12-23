@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: opis
+Components: main
+Date: Wed, 23 Dec 2026 04:54:21 +0000
+Label: OPIS
+Origin: OPIS
+Suite: opis
+MD5Sum:
+ 726a3c9d5a14fbc6e21554dd7fbd56ee             2006 main/binary-amd64/Packages
+ 12c986b17d00ce47ab11cdb38974c0a8             1272 main/binary-amd64/Packages.xz
+SHA1:
+ 47a4b7e1c3fd97f0c3394ac2e8fae2594da1d9af             2006 main/binary-amd64/Packages
+ 10238dfb9ca35534f42385d6853d401695a45931             1272 main/binary-amd64/Packages.xz
+SHA256:
+ 4986f5191a3913b314214c3f51f8983ed9c8b607dbf82a27b1e32a768d6a89af             2006 main/binary-amd64/Packages
+ e5cd6239833740e7025e0fd3859e76cf1cbad58ee0858024b0b388145dc11da9             1272 main/binary-amd64/Packages.xz
+SHA512:
+ 83637bfa87c4983379bcf7d1a1becd0d19967d2dd19602184916ba78a23cc3091f4bb765afdec53c624aaac8eaf0da91995c0451600357c39d52a936538c8bc4             2006 main/binary-amd64/Packages
+ 0ccead809e0bd857c7304422759d33b25596c86713455afadb0c10113bce6144451ece329944b40cc65d5cba3b3c2a1cf3eac912620008f66861fa8df5ab140a             1272 main/binary-amd64/Packages.xz

@@ -1,0 +1,34 @@
+Package: opis-singarena
+Architecture: all
+Version: 0.7.15
+Priority: optional
+Section: x11
+Maintainer: TC Szabla LLC <opis@tcszabla.com>
+Depends: opisos-wyglad (>= 0.7.15), qrencode, python3-gi, gir1.2-gtk-3.0
+Filename: pool/opis-singarena_0.7.15_all.deb
+Size: 360656
+MD5sum: d5bbd4c27a62f4630b10f7db40cdea73
+SHA1: b4b0a101abd1238610a48ea813f064ffb4d94469
+SHA256: 98039c9e7100fafc9f899c45b982993bf81e2071b44210ec35b650aed68680b6
+SHA512: 2d761c654da3109979c01a8b28900328a84b049d580aa8b75008bdba74d15789111f16fbe4d4097e8a918e45fad67444c2821c41f5ef6b1a27c303e4d0f176ca
+Description: SingArena w systemie OPIS (kafle, konto, łączenie z telefonem)
+ Obrazy kafli, adres serwisu, okno konta i kod QR „Połącz z komputerem". W OPIS Biznes instalator usuwa ten pakiet.
+
+Package: opisos-wyglad
+Architecture: all
+Version: 0.7.15
+Priority: optional
+Section: x11
+Maintainer: TC Szabla LLC <opis@tcszabla.com>
+Depends: fonts-inter-variable, x11-xserver-utils, xfconf, adwaita-icon-theme, python3-gi, gir1.2-gtk-3.0, gir1.2-lightdm-1, gir1.2-poppler-0.18, python3-gi-cairo, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, libnotify-bin, xfce4-docklike-plugin, xfce4-panel, xfwm4, xfdesktop4, xfce4-settings, librsvg2-common, qrencode, picom, mesa-utils, bluez, libspa-0.2-bluetooth, alsa-ucm-conf, power-profiles-daemon, gnome-calculator, gnome-system-monitor, xcape, xdotool
+Recommends: network-manager-applet
+Filename: pool/opisos-wyglad_0.7.15_amd64.deb
+Size: 13944164
+MD5sum: ae0a91c8c192ec92ee8cc9f8dcd887ae
+SHA1: fa5207e07dd42e21805133fd3406d9c2b13d4a60
+SHA256: e05357a8db03440d0f17e538a1fa3829c94bfc4232477c221ae698a8a679bbf1
+SHA512: 45668646f94f93304fc45df59936f1bdc3701ef0b631b53b7763b0ab908e4d132c3b447286b8d6cb73adaea51aa0f1ed40037625657492874f664d2ac6a96c8b
+Description: Wygląd „Kafle" systemu OPIS (jasny „Dzien" i ciemny „Noc")
+ Motywy GTK3 i ramek okien, własne ikony-kafle, tapety, przełącznik opis-motyw oraz domyślny
+ układ pulpitu XFCE: pasek zadań na dole, menu Start, przypięte aplikacje.
+
