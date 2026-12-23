@@ -11,6 +11,7 @@ start() {
   curl -fsSL "$A/opis.gpg" -o /usr/share/keyrings/opis.gpg
   chmod 644 /usr/share/keyrings/opis.gpg
   printf 'Types: deb\nURIs: %s\nSuites: opis\nComponents: main\nArchitectures: amd64\nSigned-By: /usr/share/keyrings/opis.gpg\n' "$A" > /etc/apt/sources.list.d/opis.sources
+  echo "Robię punkt przywracania. To może potrwać kilka minut, nie wyłączaj komputera."
   /usr/lib/opis/punkt utworz || true
   apt-get update
   apt-get install -y --only-upgrade -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold opisos-wyglad opis-singarena
