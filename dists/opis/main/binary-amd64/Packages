@@ -32,3 +32,22 @@ Description: Wygląd „Kafle" systemu OPIS (jasny „Dzien" i ciemny „Noc")
  Motywy GTK3 i ramek okien, własne ikony-kafle, tapety, przełącznik opis-motyw oraz domyślny
  układ pulpitu XFCE: pasek zadań na dole, menu Start, przypięte aplikacje.
 
+Package: singarena
+Architecture: amd64
+Version: 2.1.9~opis2
+Priority: optional
+Section: sound
+Maintainer: TC Szabla LLC <opis@tcszabla.com>
+Installed-Size: 139384
+Depends: libatk1.0-0t64 (>= 2.7.91), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libmpv2 (>= 0.29), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libsecret-1-0 (>= 0.7), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.9.91), libwayland-egl1 (>= 1.15.0), libx11-6, libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, zlib1g (>= 1:1.1.4), libmpv2, libnotify-bin, pulseaudio-utils
+Recommends: ffmpeg, xdg-user-dirs
+Filename: pool/singarena_2.1.9~opis2_amd64.deb
+Size: 69719096
+MD5sum: e36e3cb9f65fed07808007cbf35f2845
+SHA1: 1e053ea98e703e526c48ae28346ba6c6071ab251
+SHA256: 8c88f09dce2e40b04b7f50a5f8e096c84d619466321d723a17ff75b778551bfa
+SHA512: 4daec17b30521adaf6ae4cdc55b2f809cf2e1156c840b36cbf9cc57956102edf80df8092c516c07c4597de720835cffd617ea2c34f0eec9a0e8cb9422064df3a
+Description: SingArena — karaoke, muzyka, szkoła i społeczność
+ Aplikacja SingArena na pulpit Linux: karaoke, muzyka, wiadomości, szkoła
+ z pracowniami offline. Polecenie: singarena [plik].
+
