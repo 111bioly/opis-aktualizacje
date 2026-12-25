@@ -7,27 +7,27 @@ Maintainer: TC Szabla LLC <opis@tcszabla.com>
 Depends: opisos-wyglad (>= 0.7.18), qrencode, python3-gi, gir1.2-gtk-3.0
 Filename: pool/opis-singarena_0.7.18_all.deb
 Size: 360656
-MD5sum: 1b1ffc29f1890d34ccd26c4b85ed6932
-SHA1: 5ddc4eef0323084430810c31808a57b376f20ce2
-SHA256: 707fd12525b22e6b825f59fe981dbb9a2cf0d9b06a9a9bf851ee67874b94cdea
-SHA512: a0e47693b91b4cb13248d31bb4381d9a740824d075051eb9405a934abaa43d0d3264c0b9e55ac369263befa75733974a4952b87a17df0b79596cc017838c0ee0
+MD5sum: 07494f23aa10dc751db824484b5b0590
+SHA1: 534e40cf4bbe0b88c0b9c000a068779370b1bb82
+SHA256: fdabe818d9106c2a0c62f1b86714473bcac5e61369f7c7ea2cba1156564d9411
+SHA512: a88c1ba6eb76dc9682418da1262cdc4482f72d65da00e2f8a09cc65d89388c4753e11222fc6902e64852ede0eddb3db86f6d99512c04ef3a89141632b584a693
 Description: SingArena w systemie OPIS (kafle, konto, łączenie z telefonem)
  Obrazy kafli, adres serwisu, okno konta i kod QR „Połącz z komputerem". W OPIS Biznes instalator usuwa ten pakiet.
 
 Package: opisos-wyglad
 Architecture: all
-Version: 0.7.19
+Version: 0.7.20
 Priority: optional
 Section: x11
 Maintainer: TC Szabla LLC <opis@tcszabla.com>
 Depends: fonts-inter-variable, x11-xserver-utils, xfconf, adwaita-icon-theme, python3-gi, gir1.2-gtk-3.0, gir1.2-lightdm-1, gir1.2-poppler-0.18, python3-gi-cairo, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, libnotify-bin, xfce4-docklike-plugin, xfce4-panel, xfwm4, xfdesktop4, xfce4-settings, librsvg2-common, qrencode, picom, mesa-utils, bluez, libspa-0.2-bluetooth, alsa-ucm-conf, power-profiles-daemon, gnome-calculator, gnome-system-monitor, xcape, xdotool, heif-gdk-pixbuf, heif-thumbnailer, libheif-plugin-libde265, gnome-font-viewer, gnome-clocks, cheese, gnome-sound-recorder
 Recommends: network-manager-applet
-Filename: pool/opisos-wyglad_0.7.19_amd64.deb
-Size: 13950344
-MD5sum: 13f162ce94111ff22336387bfbc99e73
-SHA1: b62f243bd8ac51ab9d3c6b2ca882aee97fe087c4
-SHA256: c215fef2b6733da4f1bd3311700cc3f547bcef4d75d45bd3b42fcea3089b1230
-SHA512: be8912d6df49409388a5c0bd3cef68a072ada5b16cd112bfade8c34202d29216b355214c478bdc0122130bf9e18f3ac42eade2f29c5e49ff6413662011031743
+Filename: pool/opisos-wyglad_0.7.20_amd64.deb
+Size: 13953884
+MD5sum: b55182f08529cb2342ac9c2cc950f5b1
+SHA1: ec3e7531c3f7d5601f8147851f812c15cc166d87
+SHA256: fb3ff61a21bbbee69ff2ce482577456dcefa611956614522ed0da1247b711460
+SHA512: ca57501fe2f2b6f6cf227daac2d411ac9eda70083ef9ba50b97dfdb6bad18de45083856c2574417ce785ad30fe7ab477b514e1af9ac88f290f309ee4131134ab
 Description: Wygląd „Kafle" systemu OPIS (jasny „Dzien" i ciemny „Noc")
  Motywy GTK3 i ramek okien, własne ikony-kafle, tapety, przełącznik opis-motyw oraz domyślny
  układ pulpitu XFCE: pasek zadań na dole, menu Start, przypięte aplikacje.
