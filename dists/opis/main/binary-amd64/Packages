@@ -34,19 +34,19 @@ Description: Wygląd „Kafle" systemu OPIS (jasny „Dzien" i ciemny „Noc")
 
 Package: singarena
 Architecture: amd64
-Version: 2.1.9~opis3
+Version: 2.1.9~opis4
 Priority: optional
 Section: sound
 Maintainer: TC Szabla LLC <opis@tcszabla.com>
 Installed-Size: 139436
 Depends: libatk1.0-0t64 (>= 2.7.91), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libjavascriptcoregtk-4.1-0, libmpv2 (>= 0.29), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.9.91), libwayland-egl1 (>= 1.15.0), libwebkit2gtk-4.1-0 (>= 2.39.90), libx11-6, libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, zlib1g (>= 1:1.1.4), libmpv2, libnotify-bin, pulseaudio-utils
 Recommends: ffmpeg, xdg-user-dirs
-Filename: pool/singarena_2.1.9~opis3_amd64.deb
-Size: 69739000
-MD5sum: 069a94f5eeb385b923312c32bad9de91
-SHA1: 0357ddf223f252adb83911d61066adb71146e086
-SHA256: e78fa2ae868bb5fbdf3198716fa2fb10013e5025fa34e017f43155b5201a17c8
-SHA512: 4dd648b566840e3b266b1d15df3fd694a48d8e0316bbe38725e59c9eab2d462c14a3b682d09b1661281a6cfb0a69994bbf54bccb57081a921d897109c9209d8d
+Filename: pool/singarena_2.1.9~opis4_amd64.deb
+Size: 69737988
+MD5sum: a79ee3fb70d876726976c69ede12315f
+SHA1: c9a71736e0bbae4f742a339ff078def53ac7effa
+SHA256: a8c986c0b96d3b033ea59dd29a9df393c129412905c96e463890ed9d894caa9f
+SHA512: c582c1e2456cfa5c1472dbea8bafbb13381092dc72013fe9ff02fce3f0c82fca01de1d242e3302b2063765b86000d36a8adabfa5f7b4cc4c75160646193e3114
 Description: SingArena — karaoke, muzyka, szkoła i społeczność
  Aplikacja SingArena na pulpit Linux: karaoke, muzyka, wiadomości, szkoła
  z pracowniami offline. Polecenie: singarena [plik].

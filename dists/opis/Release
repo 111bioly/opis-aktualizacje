@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: opis
 Components: main
-Date: Fri, 25 Dec 2026 18:20:36 +0000
+Date: Fri, 25 Dec 2026 19:39:12 +0000
 Label: OPIS
 Origin: OPIS
 Suite: opis
 MD5Sum:
- 5a5ceb667b602bb0423b95cfcbca471b             3701 main/binary-amd64/Packages
- da63e77799c39b53d47a11fd446b9507             2016 main/binary-amd64/Packages.xz
+ 943a148ff1ca16fcb54ac36a8f90c371             3701 main/binary-amd64/Packages
+ 0c9c6cf521e505729c323cb98ed8252b             2016 main/binary-amd64/Packages.xz
 SHA1:
- 7a0598bb36f3ea8c9cfa44752f5e7d27e0fb4e6b             3701 main/binary-amd64/Packages
- cf1aad88916c09fa56802dcae5ba9e880020c006             2016 main/binary-amd64/Packages.xz
+ 6a7815ea1d7546aa60f28f24e258c88705ab311b             3701 main/binary-amd64/Packages
+ e8b129052e89b6cc2345317b44ba6897285731e9             2016 main/binary-amd64/Packages.xz
 SHA256:
- 6622230d92ce4ff012d479163ee33b126a87969a796e26d080272895000d4573             3701 main/binary-amd64/Packages
- 250aaaf03915f33c315f84b667a61bf7d4e084e90a111a21267337733cb88d38             2016 main/binary-amd64/Packages.xz
+ 1db40398f4de4a7f58b7deebebbdc7378d7923d8fe32690a77c4149e5372224b             3701 main/binary-amd64/Packages
+ 30b903fb7314d251bcdd8afe64105c8b4f3d1a88b4c71c080bd36357b1d9a9ee             2016 main/binary-amd64/Packages.xz
 SHA512:
- b7b961a88ed4c80bf88ff40992eff428e0e142cc2823b0a191f2cf97a666804a32eb96b95bf4994e0008b9381c789419844d82ec4f1face72af06bb3995c1e39             3701 main/binary-amd64/Packages
- e3eafd1336b53eeaed3854df328073dcee9b7b88e4f199beba0db2706ab1da59ba88f0e20796a2d10effb3e253cbfdf6eac1ca69743cf35cff0d4014e2ef275c             2016 main/binary-amd64/Packages.xz
+ 0d9ab5861a2c1f4f0aab0675a9a2776e7dee4d4b7941f8c9d8a33aec1a30a7078d6b850c926e1f6a9a77ca497b54e6e0091e8cd5499008ad7f456ad65e74e81b             3701 main/binary-amd64/Packages
+ 96e1bc7b89cb71b3a3614d99243faf1ce565a5d89378f68ded1a8f48c029201cf6a660c851a5d875b8f776fd12c94c431425f3142def931ca4f17151795edac9             2016 main/binary-amd64/Packages.xz
