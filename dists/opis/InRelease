@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: opis
 Components: main
-Date: Wed, 23 Dec 2026 04:54:21 +0000
+Date: Fri, 25 Dec 2026 00:24:48 +0000
 Label: OPIS
 Origin: OPIS
 Suite: opis
 MD5Sum:
- 726a3c9d5a14fbc6e21554dd7fbd56ee             2006 main/binary-amd64/Packages
- 12c986b17d00ce47ab11cdb38974c0a8             1272 main/binary-amd64/Packages.xz
+ 500d93d8b7571b19b7bbff17fe3f34f7             2129 main/binary-amd64/Packages
+ e2faf09247c012de4ca69236667ca764             1340 main/binary-amd64/Packages.xz
 SHA1:
- 47a4b7e1c3fd97f0c3394ac2e8fae2594da1d9af             2006 main/binary-amd64/Packages
- 10238dfb9ca35534f42385d6853d401695a45931             1272 main/binary-amd64/Packages.xz
+ e10ed7533d0da29e34a7579cf1a9abb3accb5cf9             2129 main/binary-amd64/Packages
+ d5ac4cc526342332fd9b4abb967332c0b97567eb             1340 main/binary-amd64/Packages.xz
 SHA256:
- 4986f5191a3913b314214c3f51f8983ed9c8b607dbf82a27b1e32a768d6a89af             2006 main/binary-amd64/Packages
- e5cd6239833740e7025e0fd3859e76cf1cbad58ee0858024b0b388145dc11da9             1272 main/binary-amd64/Packages.xz
+ 5bceea2d722f4bd41efd55bee4d215db957f149ed042a04fa334721e60ce277e             2129 main/binary-amd64/Packages
+ d31ceaad166e54ecf33bb02a8d2873cd214e799dc1fd557192fc5153f410479a             1340 main/binary-amd64/Packages.xz
 SHA512:
- 83637bfa87c4983379bcf7d1a1becd0d19967d2dd19602184916ba78a23cc3091f4bb765afdec53c624aaac8eaf0da91995c0451600357c39d52a936538c8bc4             2006 main/binary-amd64/Packages
- 0ccead809e0bd857c7304422759d33b25596c86713455afadb0c10113bce6144451ece329944b40cc65d5cba3b3c2a1cf3eac912620008f66861fa8df5ab140a             1272 main/binary-amd64/Packages.xz
+ fdbd68266c4d40b6c58cbd9ea7d23e14503165ebfd55154acb8d24e277b7c6be18b5b57d0cae92cb38f6e2ea8ab2b4093a64aa15deb661c957acc578dae9f28e             2129 main/binary-amd64/Packages
+ bdb77b2f27e3023c1107fb24b0ea4f352c4f807897163e7ae63df3889186a055bd1347f1a957a3763f4baf0c733dac728e1045651b3607441984dea4b7402d6f             1340 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQSfzXUVmoNO0PLnwNKxVcAymOtM0gUCaytUABsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQsVXAMpjrTNLuRQEA+ARhW7DBIeRa1RUT3gnC
-lDExNsRrIXeRXv9GPJ2GuVoA/jyXcOwxJQw8g1dEy+yyaRvOtH2QzmNMkYqRGknz
-2/QF
-=SqeG
+iJEEARYKADkWIQSfzXUVmoNO0PLnwNKxVcAymOtM0gUCay230RsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQsVXAMpjrTNJdQQD8CYZNf8F6dNaD7Y+sZAf1
+nVuVTwQW/czPQd5+y9WGQYwA/jNvI+dRikkHUxzawp2OKx0fChNz9uZk2WSZKCZ+
+yfkP
+=Gv9w
 -----END PGP SIGNATURE-----
