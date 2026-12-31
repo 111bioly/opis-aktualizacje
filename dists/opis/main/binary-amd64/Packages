@@ -7,10 +7,10 @@ Maintainer: TC Szabla LLC <opis@tcszabla.com>
 Depends: opisos-wyglad (>= 0.7.18), qrencode, python3-gi, gir1.2-gtk-3.0
 Filename: pool/opis-singarena_0.7.19_all.deb
 Size: 392120
-MD5sum: 92181f1465e3e6d3cb3dc825b6a9a0b0
-SHA1: b5f4efa76356f60683d3dc2eea892e6683bde9c4
-SHA256: 0ff96072e27693d6aab2e703a617fc767c998664ea7c7ca5c952e1ba44661410
-SHA512: 180be1d78f5b224adb6cc08e814e4f3ed01eca82f4fabd6aeb2d71df38dbe0e0e3f67b9f07849ea4554d8f74b906e79f346c29dbdba6d5a6fea9ce2f153252e7
+MD5sum: 3e1c6c4bcf8c8535f882ea76d9ead138
+SHA1: 82c7a032930d038fe3b3ad702181334c98fdd6c9
+SHA256: 669c7800834583037413f19942161a3695ae53b8644519b62d77477c21abeec3
+SHA512: 5448c8847348ffc05a91daf18fd8b179465c7d3b9a72d3d3b0e2555552892736e6a40488996b66cb60fbd37e646808987dfd09b5a99acf5c2c78708f899b406d
 Description: SingArena w systemie OPIS (kafle, konto, łączenie z telefonem)
  Obrazy kafli, adres serwisu, okno konta i kod QR „Połącz z komputerem". W OPIS Biznes instalator usuwa ten pakiet.
 
@@ -23,30 +23,30 @@ Maintainer: TC Szabla LLC <opis@tcszabla.com>
 Depends: fonts-inter-variable, x11-xserver-utils, xfconf, adwaita-icon-theme, python3-gi, gir1.2-gtk-3.0, gir1.2-lightdm-1, gir1.2-poppler-0.18, python3-gi-cairo, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, libnotify-bin, xfce4-docklike-plugin, xfce4-panel, xfwm4, xfdesktop4, xfce4-settings, librsvg2-common, qrencode, picom, mesa-utils, bluez, libspa-0.2-bluetooth, alsa-ucm-conf, power-profiles-daemon, gnome-calculator, gnome-system-monitor, xcape, xdotool, heif-gdk-pixbuf, heif-thumbnailer, libheif-plugin-libde265, gnome-font-viewer, gnome-clocks, cheese, gnome-sound-recorder, fdisk, e2fsprogs, ntfs-3g
 Recommends: network-manager-applet
 Filename: pool/opisos-wyglad_0.7.24_amd64.deb
-Size: 13971044
-MD5sum: 70f20ecd237eee17857be76815076768
-SHA1: 44b557111280cc63794794969acbd905a1a93d2b
-SHA256: 1358db30e368444e00aacad5adbff1b1ef83a68d57aa27815aaf920a13182736
-SHA512: 3b0e010083da16a2d290a07f9349624451781d46dd02f8380afd23077ae53ea8d239d25ee6f26544e6cde544e71210b92cf746576681f7915104a940b1538369
+Size: 13971040
+MD5sum: 37e318796f3c0465d7fcb2a6ddfb0e20
+SHA1: 3a94aa51e02c97e8aff68972792442fb2cb39bed
+SHA256: 9cc6c2ac78b1b9149cfa9c24cf79842478e6aea17397ed9efe7d8bbe595b0378
+SHA512: ee3a4e20d52641038b681bc20709ae9e7ada70d1ad76a875c4cd3b5e9257c7c3b3f8cd6f88f671796554b246c68675d69da381def99aacff5b162fd80f8fc9e6
 Description: Wygląd „Kafle" systemu OPIS (jasny „Dzien" i ciemny „Noc")
  Motywy GTK3 i ramek okien, własne ikony-kafle, tapety, przełącznik opis-motyw oraz domyślny
  układ pulpitu XFCE: pasek zadań na dole, menu Start, przypięte aplikacje.
 
 Package: singarena
 Architecture: amd64
-Version: 2.1.9~opis4
+Version: 2.1.9~opis6
 Priority: optional
 Section: sound
 Maintainer: TC Szabla LLC <opis@tcszabla.com>
-Installed-Size: 139436
+Installed-Size: 139440
 Depends: libatk1.0-0t64 (>= 2.7.91), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libjavascriptcoregtk-4.1-0, libmpv2 (>= 0.29), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.9.91), libwayland-egl1 (>= 1.15.0), libwebkit2gtk-4.1-0 (>= 2.39.90), libx11-6, libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, zlib1g (>= 1:1.1.4), libmpv2, libnotify-bin, pulseaudio-utils
 Recommends: ffmpeg, xdg-user-dirs
-Filename: pool/singarena_2.1.9~opis4_amd64.deb
-Size: 69737988
-MD5sum: a79ee3fb70d876726976c69ede12315f
-SHA1: c9a71736e0bbae4f742a339ff078def53ac7effa
-SHA256: a8c986c0b96d3b033ea59dd29a9df393c129412905c96e463890ed9d894caa9f
-SHA512: c582c1e2456cfa5c1472dbea8bafbb13381092dc72013fe9ff02fce3f0c82fca01de1d242e3302b2063765b86000d36a8adabfa5f7b4cc4c75160646193e3114
+Filename: pool/singarena_2.1.9~opis6_amd64.deb
+Size: 69741248
+MD5sum: ad9141ed30914f72c7c8fe8f5cd491a4
+SHA1: 526a66dbd38430035c378264a2b5516aa92ddc00
+SHA256: e2ab942dc3724e09af18e24ae6a9ec2b23a65acb0fb3a676a329a3b99c144cc2
+SHA512: 79b51a7ab329bcb3c2677aab686ce91777ed19fe7ab48af47fc2caa0e13422a2ebd002503d0cc042c5ea2655400c2007af7e91c9a68cf0464b09fb2aca5e949c
 Description: SingArena — karaoke, muzyka, szkoła i społeczność
  Aplikacja SingArena na pulpit Linux: karaoke, muzyka, wiadomości, szkoła
  z pracowniami offline. Polecenie: singarena [plik].
